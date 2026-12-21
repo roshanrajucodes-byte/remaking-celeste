@@ -1,8 +1,13 @@
 ﻿# remaking-celeste but evil
 
+Movment:
+
  arrow keys to move 
- c is dash
- ye have fun it is fricking hell
+ 
+ c is dash can dash twice touching wall or floor recharges it
+ 
+ ye have fun it is fricking hell took me 30 min
+ 
 bunny hop to gain speed faster 
 
 Inspo : celeste
